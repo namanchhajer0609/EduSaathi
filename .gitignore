@@ -1,0 +1,13 @@
+.venv/
+.env
+**/.env
+.adk/
+**/.adk/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+edusaathi_agent/rag/vector_db/
+.DS_Store
